@@ -10,6 +10,7 @@ math: katex
 
 **对 Issue #1472 的修复及解决 Sail 存在主义危机的第一次尝试**  
 *主讲人：只羊*
+Recording: 【只羊 - 存在主义危机:修复Sail语言的存在类型在Lean4后端的代码生成 - 20260211 - 内部分享，仅用于技术交流】 https://www.bilibili.com/video/BV1nxctzAEMD/?share_source=copy_web
 
 ---
 # Sail 语言介绍
